@@ -4,7 +4,7 @@ Bold Minds is a small, independent software company in Phoenix, Arizona, bootstr
 
 Our product is **[Stenzil](https://stenzil.io)**. It makes website changes for small and medium size businesses: the owner asks in their own words, sees a preview, and nothing goes live until they say yes.
 
-Most of what's below started as something we needed while building our own products. We publish it as open source (MIT) because the same problems slow other engineers down too, and so anyone can see how we build: every repo carries its tests and the same CI.
+Most of what's below started as something we needed while building our own products. We publish it as open source (MIT) so anyone can see exactly how we build: every repo carries its tests and the same CI.
 
 ### Claude Code plugins
 
